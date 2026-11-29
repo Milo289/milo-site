@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects | Milo</title>
-<meta name="description" content="Projects by Milo: a door sign, a Discord rules bot and this website.">
+<meta name="description" content="Projects by Milo: Milix, a Discord bot, a door sign and this website.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23b4442c'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#f6f3ec">
 <link rel="canonical" href="https://milo289.github.io/milo-site/projects.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Projects | Milo">
-<meta property="og:description" content="Projects by Milo: a door sign, a Discord rules bot and this website.">
+<meta property="og:description" content="Projects by Milo: Milix, a Discord bot, a door sign and this website.">
 <meta property="og:url" content="https://milo289.github.io/milo-site/projects.html">
 <style>
 :root {
@@ -115,6 +115,10 @@ html { scroll-behavior: smooth; }
   a { color: #000; }
 }
 
+.feat { margin: 0 0 1rem; }
+.feat li { padding-left: 1.1rem; text-indent: -1.1rem; margin: 0.35rem 0; }
+.feat li::before { content: "– "; color: var(--muted); }
+
 </style>
 </head>
 <body>
@@ -127,33 +131,39 @@ html { scroll-behavior: smooth; }
   </nav>
 
   <main>
-  <h1>Projects</h1>
-  <p class="muted">Things I've built, newest first.</p>
+    <h1>Projects</h1>
+    <p class="muted">What I'm building and what I've built.</p>
 
-  <div class="project">
-    <h3>Saga Techbox door</h3>
-    <p class="meta">JavaScript · November 2026</p>
-    <p>A smart sign for a door. The screen shows Open, Gesloten or Bezet, and can say until what time. Instead of knocking, visitors tap Deurbel, Tijd booken or Vraagje.</p>
-    <p>You run it from a control panel on your computer or phone, protected with a PIN. It runs on Mac, Windows and Linux, and there's an iPhone and iPad version too. Everything on screen is in Dutch. <a href="https://github.com/Milo289/saga-techbox-door">Code on GitHub</a></p>
-  </div>
+    <div class="project">
+      <h3>Milix</h3>
+      <p class="meta">Discord bot · in development</p>
+      <p>A Discord bot for moderation and support. I'm still building it, so the first launch goes well. You set everything up with one command, /setup, or on the website at <a href="https://milix.onrender.com">milix.onrender.com</a>. I'm also trying to add AI moderation.</p>
+      <p>What it does so far:</p>
+      <ul class="feat">
+        <li>Moderation: warnings, timeouts, kicks and bans, each with a case number and a log message.</li>
+        <li>Tickets and ModMail. A closed ticket comes with a transcript.</li>
+        <li>AutoMod for swearing, spam and scam links.</li>
+        <li>Verification, in a few different ways.</li>
+        <li>Levels and XP, giveaways and roles with buttons.</li>
+        <li>Community rules and birthdays.</li>
+      </ul>
+    </div>
 
-  <div class="project">
-    <h3>This website</h3>
-    <p class="meta">HTML · November 2026</p>
-    <p>Three pages of plain HTML and CSS, no frameworks, hosted on GitHub Pages. <a href="https://github.com/Milo289/milo-site">Code on GitHub</a></p>
-  </div>
+    <div class="project">
+      <h3>Saga Techbox door</h3>
+      <p class="meta">Door sign</p>
+      <p>A door sign with a screen that shows Open, Gesloten or Bezet. It can also say until what time. Instead of knocking, visitors tap Deurbel, Tijd booken or Vraagje.</p>
+      <p>You run it from a control panel on your computer or phone, locked with a PIN. Everything on screen is in Dutch. <a href="https://github.com/Milo289/saga-techbox-door">Code on GitHub</a></p>
+    </div>
 
-  <div class="project">
-    <h3>Rules bot</h3>
-    <p class="meta">Discord bot</p>
-    <p>A Discord bot that keeps a server's rules in order.</p>
-  </div>
-
-  <p class="muted" style="margin-top:1rem">More on <a href="https://github.com/Milo289">my GitHub</a>.</p>
-
+    <div class="project">
+      <h3>This website</h3>
+      <p class="meta">HTML and CSS</p>
+      <p>The site you're on. <a href="https://github.com/Milo289/milo-site">Code on GitHub</a></p>
+    </div>
   </main>
 
-  <footer>Milo · updated November 2026</footer>
+  <footer>Milo</footer>
 </div>
 </body>
 </html>

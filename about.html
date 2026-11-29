@@ -115,6 +115,10 @@ html { scroll-behavior: smooth; }
   a { color: #000; }
 }
 
+.feat { margin: 0 0 1rem; }
+.feat li { padding-left: 1.1rem; text-indent: -1.1rem; margin: 0.35rem 0; }
+.feat li::before { content: "– "; color: var(--muted); }
+
 </style>
 </head>
 <body>
@@ -127,22 +131,23 @@ html { scroll-behavior: smooth; }
   </nav>
 
   <main>
-  <h1>About me</h1>
+    <h1>About me</h1>
+    <p class="lead">Hi, I'm Milo. I make Discord bots.</p>
+    <p>I also make plugins and small apps. I like automating boring stuff, like things that lock and unlock by themselves.</p>
+    <p>There's always something new I'm working on.</p>
 
-  <p class="lead">Hi, I'm Milo. I like making things people can actually use.</p>
-  <p>Most of it is Discord bots, mainly moderation and rules bots. Besides that I make plugins and small apps. I also like automating boring stuff, like having things lock and unlock by themselves.</p>
-  <p>There's always a next thing I'm working on, so this page changes now and then.</p>
+    <div class="label">About this site</div>
+    <p>It's plain HTML and CSS, three pages, hosted on GitHub Pages. <a href="https://github.com/Milo289/milo-site">The code is on GitHub</a>.</p>
 
-  <div class="label">Find me</div>
-  <ul>
-    <li><span class="k">Discord</span><a href="https://discord.com/users/1309180694404272199">Milo</a></li>
-    <li><span class="k">Github</span><a href="https://github.com/Milo289">Milo289</a></li>
-    <li><span class="k">Youtube</span><a href="https://www.youtube.com/channel/UCtzFVcosuX80czHA5ly_Fjw">Milo</a></li>
-  </ul>
-
+    <div class="label">Find me</div>
+    <ul>
+      <li><span class="k">Discord</span>milo256 · <a href="https://discord.com/users/1309180694404272199">profile</a></li>
+      <li><span class="k">Github</span><a href="https://github.com/Milo289">Milo289</a></li>
+      <li><span class="k">Youtube</span><a href="https://www.youtube.com/channel/UCtzFVcosuX80czHA5ly_Fjw">Milo</a></li>
+    </ul>
   </main>
 
-  <footer>Milo · updated November 2026</footer>
+  <footer>Milo</footer>
 </div>
 </body>
 </html>
