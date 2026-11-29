@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Milo</title>
+<meta name="robots" content="noindex">
+<style>
+:root {
+  --bg: #f6f3ec;
+  --text: #211f1c;
+  --muted: #736f66;
+  --line: #ddd8cc;
+  --accent: #b4442c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171715;
+    --text: #e9e6dd;
+    --muted: #9b978c;
+    --line: #34332f;
+    --accent: #e8866d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 18px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.page {
+  max-width: 35rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1.25rem;
+  padding-bottom: 0.9rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+nav .name { margin-right: auto; font-weight: 700; color: var(--text); text-decoration: none; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--text); text-decoration: underline; }
+nav a[aria-current="page"] { color: var(--text); text-decoration: underline; text-underline-offset: 0.3em; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+
+h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 0.6rem; }
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 2.5rem 0 0.6rem;
+}
+h3 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 0.1rem; }
+
+p { margin: 0 0 1rem; }
+.lead { font-size: 1.15rem; }
+.muted { color: var(--muted); }
+.meta { color: var(--muted); font-size: 0.85rem; margin: 0 0 0.5rem; }
+
+a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+ul { margin: 0 0 1rem; padding: 0; list-style: none; }
+li { margin: 0.3rem 0; }
+li .k { display: inline-block; min-width: 5.5rem; color: var(--muted); }
+
+.project { padding: 1.4rem 0; border-top: 1px solid var(--line); }
+.project:first-of-type { border-top: 0; padding-top: 0.4rem; }
+.project p:last-child { margin-bottom: 0; }
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+::selection { background: var(--accent); color: var(--bg); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+@media (min-width: 640px) {
+  body { font-size: 19px; }
+  .page { padding-top: 2.5rem; }
+  h1 { font-size: 2.4rem; }
+}
+
+h1, h3, .lead { text-wrap: balance; }
+p { text-wrap: pretty; }
+html { scroll-behavior: smooth; }
+
+@media print {
+  body { background: #fff; color: #000; font-size: 12pt; }
+  nav { display: none; }
+  a { color: #000; }
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+  <nav>
+    <a class="name" href="/milo-site/">Milo</a>
+    <a href="/milo-site/">Home</a>
+    <a href="/milo-site/about.html">About</a>
+    <a href="/milo-site/projects.html">Projects</a>
+  </nav>
+  <main>
+    <h1>Page not found</h1>
+    <p>There's nothing at this address. Maybe a typo in the link? You can go back to the <a href="/milo-site/">home page</a>.</p>
+  </main>
+  <footer>Milo</footer>
+</div>
+</body>
+</html>
